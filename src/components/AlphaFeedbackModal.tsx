@@ -91,8 +91,8 @@ export const AlphaFeedbackModal: React.FC<AlphaFeedbackModalProps> = ({
         {/* Modal Header */}
         <div className="pb-4 mb-6 border-b border-stone-100">
           <div className="flex items-center gap-2 mb-1.5">
-            <span className="px-2.5 py-0.5 rounded-full text-[11px] font-mono font-bold bg-indigo-100 text-indigo-800 border border-indigo-300">
-              Versi Beta v0.2
+            <span className="px-2.5 py-0.5 rounded-full text-xs font-bold bg-indigo-100 text-indigo-800 border border-indigo-300">
+              Beta v0.5
             </span>
             <span className="text-xs text-slate-400">·</span>
             <span className="text-xs text-slate-500 font-semibold uppercase tracking-wider">

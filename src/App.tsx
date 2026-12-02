@@ -183,7 +183,7 @@ export default function App() {
                 EDTI <span className="font-normal text-slate-400 text-xs sm:text-sm">· UPI</span>
               </span>
               <span className="px-2 py-0.5 text-xs font-bold uppercase tracking-wider bg-indigo-100 text-indigo-900 rounded-md border border-indigo-300">
-                Beta v0.2
+                Beta v0.5
               </span>
             </div>
           </button>
@@ -261,7 +261,7 @@ export default function App() {
                   Portal Asesmen Mandiri EDTI
                 </span>
                 <span className="px-2 py-0.5 text-xs font-bold uppercase bg-indigo-100 text-indigo-800 rounded border border-indigo-300">
-                  Beta v0.2
+                  Beta v0.5
                 </span>
               </div>
               <div className="text-xs text-slate-500 hidden sm:block">
@@ -327,7 +327,7 @@ export default function App() {
                     {/* Subtle editorial kicker badge */}
                     <div className="inline-flex flex-wrap items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-stone-200/90 text-xs sm:text-sm text-slate-600 shadow-xs">
                       <Sparkles className="w-4 h-4 text-indigo-500 shrink-0" />
-                      <span>EdTech Direction &amp; Insight (EDTI) · Versi Beta (v0.2)</span>
+                      <span>EdTech Direction &amp; Insight (EDTI) · Beta v0.5</span>
                       <span className="text-slate-300 hidden sm:inline">|</span>
                       <span className="font-semibold text-indigo-800">Uji Coba Terbuka UPI</span>
                     </div>
@@ -364,7 +364,7 @@ export default function App() {
                       <div className="flex flex-wrap items-center justify-between gap-2">
                         <div className="flex flex-wrap items-center gap-2">
                           <span className="px-2.5 py-0.5 rounded font-bold text-xs bg-indigo-100 text-indigo-900 border border-indigo-300">
-                            BETA v0.2
+                            BETA v0.5
                           </span>
                           <span className="text-xs sm:text-sm text-slate-700 font-medium">
                             Tahap Uji Coba Terbuka &amp; Evaluasi Kelayakan (Model 4D)
@@ -744,7 +744,7 @@ export default function App() {
                 EDTI — EdTech Direction &amp; Insight
               </span>
               <span className="px-2 py-0.5 rounded text-xs font-bold bg-indigo-100 text-indigo-900 border border-indigo-300">
-                v0.2.0-beta
+                v0.5.0-beta
               </span>
             </div>
             <p className="text-slate-600">
