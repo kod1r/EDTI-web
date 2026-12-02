@@ -1,0 +1,6 @@
+{
+  "name": "EDTI - EdTech Talent Indicator",
+  "description": "Website asesmen diri dan rekomendasi karier berbasis profil lulusan mahasiswa Teknologi Pendidikan UPI (Versi Beta - Uji Coba Terbuka).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

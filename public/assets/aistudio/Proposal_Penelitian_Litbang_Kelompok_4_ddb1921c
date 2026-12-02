@@ -1,0 +1,1468 @@
+﻿PENGEMBANGAN WEBSITE ASESMEN DIRI DAN REKOMENDASI KARIER BERDASARKAN PROFIL LULUSAN MAHASISWA TEKNOLOGI PENDIDIKAN
+
+
+
+
+ Universitas Pendidikan Indonesia - Wikipedia bahasa Indonesia, ensiklopedia  bebas 
+
+
+
+
+
+PROPOSAL
+
+
+diajukan untuk memenuhi sebagian dari syarat kelulusan mata kuliah Penelitian dan Pengembangan Teknologi Pendidikan 
+
+
+
+
+Oleh:
+Elma Mukhsinah
+	NIM 2310711
+	Fayyaza Ariefa Yusvinanda
+	NIM 2300611
+	Gracia Emmanuella
+	NIM 2300407
+	Khaula Maritza Sulaeman
+	NIM 2300774
+	
+
+
+
+
+
+
+
+
+
+
+
+PROGRAM STUDI TEKNOLOGI PENDIDIKAN
+FAKULTAS ILMU PENDIDIKAN
+UNIVERSITAS PENDIDIKAN INDONESIA
+2026
+________________
+DAFTAR ISI
+DAFTAR ISI        2
+DAFTAR TABEL        3
+BAB I PENDAHULUAN        4
+1. Lokasi Penelitian        4
+2. Identifikasi Kebutuhan Masalah        4
+3. Signifikansi Pengembangan        7
+4. Tujuan Pengembangan Produk        7
+BAB II RENCANA TAHAPAN PENGEMBANGAN PRODUK        8
+1. Deskripsi Produk        8
+2. Spesifikasi Teknis        8
+3. Langkah-Langkah Pengembangan Produk        9
+4. Analisis Sumber Daya        13
+5. Jadwal Pelaksanaan (Timeline)        14
+6. Evaluasi dan Pemantauan        15
+BAB III KESIMPULAN        17
+DAFTAR PUSTAKA        18
+________________
+
+
+DAFTAR TABEL
+Tabel 1.1 Kisi-Kisi Instrumen Analisis Kebutuhan        5
+Tabel 1.2 Hasil Analisis Pemahaman Umum dan Arah Karier Mahasiswa        6
+Tabel 1.3 Hasil Analisis Kebutuhan Mahasiswa terhadap Media Asesmen Diri        6
+Tabel 2.1 Spesifikasi Teknis Produk        8
+Tabel 2.2 Kisi-kisi Instrumen Asesmen        10
+Tabel 2.3 Lembar Validasi Ahli Materi        11
+Tabel 2.4 Lembar Validasi Ahli Media        11
+Tabel 2.5 Lembar Validasi Ahli Instrumen Asesmen        12
+Tabel 2.6 Angket Respon Pengguna        12
+Tabel 2.7 Storyboard        13
+Tabel 2.8 Ringkasan Tahap Pengembangan        14
+Tabel 2.9 Sumber Daya Manusia        15
+Tabel 2.10 Jadwal Pelaksanaan        16
+Tabel 2.11 Kriteria Interpretasi Persentase Skor        17
+
+
+________________
+BAB I 
+PENDAHULUAN
+1. Lokasi Penelitian
+Program Studi Teknologi Pendidikan, Fakultas Ilmu Pendidikan (FIP) Universitas Pendidikan Indonesia, Jl. Dr. Setiabudhi No. 229, Bandung, 40154, Jawa Barat.
+
+
+2. Identifikasi Kebutuhan Masalah
+1. Latar Belakang
+Teknologi Pendidikan merupakan bidang studi dan praktik etis untuk memfasilitasi pembelajaran serta meningkatkan kinerja melalui penciptaan, penggunaan, dan pengelolaan proses dan sumber daya teknologi yang tepat (Januszewski & Molenda, 2008). Cakupan bidang tersebut menjadikan lulusan Program Studi Teknologi Pendidikan diharapkan dapat berperan sebagai instructional designer, learning content developer, pengembang media pembelajaran, dan peran profesional lainnya. Perumusan peran lulusan ini sejalan dengan arah penyusunan capaian pembelajaran lulusan dalam standar Nasional Pendidikan Tinggi (Permendikbud No. 3 Tahun 2020) yang mengacu pada Kerangka Kualifikasi Nasional Indonesia (Perpres No. 8 Tahun 2012). Program Studi Teknologi Pendidikan memiliki lima profil lulusan, yaitu (P1) Praktisi Teknologi Pendidikan, (P2) Calon Pengajar, (P3) Asisten Peneliti/Analis Teknologi Pendidikan, (P4) Edutechnopreneurship, dan (P5) Pengembang Kurikulum. Penjaminan mutu lulusan mengacu pula pada Permendikbudristek No. 53 Tahun 2023 tentang Penjaminan Mutu Pendidikan Tinggi, sedangkan profil Calon Pengajar berkaitan dengan kualifikasi dan kompetensi pendidik sebagaimana diatur dalam UU No. 14 Tahun 2005 tentang Guru dan Dosen serta Permendiknas No. 16 Tahun 2007. 
+
+
+2. Rumusan Masalah
+Berdasarkan uraian tersebut, masalah yang akan diselesaikan dirumuskan sebagai berikut.
+1. Bagaimana kondisi faktual pemahaman dan kesiapan mahasiswa Teknologi Pendidikan terhadap kelima profil lulusan, serta kebutuhan mereka akan media asesmen diri?
+2. Bagaimana rancangan dan produk media asesmen diri kesiapan profil lulusan Teknologi Pendidikan yang dikembangkan berdasarkan hasil analisis kebutuhan?
+3. Bagaimana kelayakan media tersebut ditinjau dari penilaian ahli materi, ahli media, dan ahli instrumen/evaluasi?
+4. Bagaimana respons dan kebermanfaatan media menurut mahasiswa sebagai pengguna? 
+3. Kisi-kisi Instrumen
+Analisis kebutuhan dilakukan pada tahap Define model 4D (Thiagarajan, Semmel, & Semmel, 1974) menggunakan instrumen berupa angket kepada mahasiswa Teknologi Pendidikan lintas semester. Angket terdiri atas identitas responden, enam pernyataan tentang pemahaman umum dan arah karier, lima pernyataan tentang kebutuhan media asesmen diri. Keduanya berskala empat (STS = Sangat Tidak Setuju, TS = Tidak Setuju, S = Setuju, SS = Sangat Setuju) serta tiga pertanyaan pilihan (checklist) tentang profil lulusan yang diketahui, profil yang diminati, dan alat asesmen diri yang pernah digunakan. Kisi-kisi instrumen disajikan pada Tabel 1.1 
+Tabel 1.1 Kisi-Kisi Instrumen Analisis Kebutuhan
+No.
+	Bagian
+	Aspek dan Indikator
+	No. Butir
+	Bentuk
+	1
+	A. Identitas responden
+	Nama/inisial; angkatan/semester; pengalaman relevan (magang, asisten dosen, proyek, usaha)
+	–
+	Isian
+	2
+	B. Pemahaman umum dan arah karier
+	Pemahaman konsep Teknologi Pendidikan (menciptakan, menggunakan, dan mengelola proses serta sumber belajar); pemahaman materi yang harus dikuasai lulusan; gambaran arah karier; keyakinan mengambil keputusan karier; pengetahuan atas minat dan kekuatan diri; kebingungan akibat luasnya pilihan karier
+	1–6
+	Skala 4
+	3
+	C. Kebutuhan media asesmen diri
+	Kebutuhan alat penilaian kesiapan; manfaat media dalam memilih profil lulusan; kebutuhan hasil langsung dengan umpan balik/rekomendasi; kenyamanan akses lewat ponsel atau web; tampilan menarik dan mudah dipahami
+	1–5
+	Skala 4
+	4
+	D. Pilihan (checklist)
+	Profil lulusan yang diketahui; profil yang paling diminati; alat asesmen diri karier/kompetensi yang pernah digunakan (Satu Persen, Karir.com, Coreltera, Pasker ID, Aku Pintar, atau lainnya)
+	1–3
+	Checklist
+	
+
+4. Hasil Analisis Kebutuhan
+Pengumpulan data dilakukan melalui penyebaran angket kepada mahasiswa Program Studi Teknologi Pendidikan FIP UPI angkatan 2023–2026. Data yang diperoleh terdiri atas 201 respons valid, meliputi 54 mahasiswa angkatan 2023, 46 mahasiswa angkatan 2024, 50 mahasiswa angkatan 2025, dan 51 mahasiswa angkatan 2026. Hasil analisis kebutuhan yang memperlihatkan pemahaman umum terkait ruang lingkup Teknologi Pendidikan dan arah karier mahasiswa disajikan pada Tabel 1.2.
+Tabel 1.2 Hasil Analisis Pemahaman Umum dan Arah Karier Mahasiswa
+Indikator yang Diukur
+	Rata-rata Skor
+	Memahami ruang lingkup Teknologi Pendidikan (TP)
+	3,62
+	Memahami materi yang harus dikuasai sebagai lulusan (TP)
+	3,13
+	Memiliki gambaran arah karier setelah lulus
+	2,78
+	Keyakinan dalam pengambilan keputusan karier yang tepat
+	2,84
+	Mengetahui minat dan kekuatan diri yang berkaitan dengan karier
+	2,88
+	Kebingungan menentukan arah karena luasnya pilihan karier
+	3,23
+	
+
+Terdapat perbedaan antara pemahaman mahasiswa terhadap bidang Teknologi Pendidikan dan kesiapan mereka menentukan arah karier. Mahasiswa cenderung memahami bidang studinya, tetapi belum semuanya mampu menerjemahkan pemahaman tersebut menjadi keputusan karier yang jelas. Temuan tersebut menjadi dasar kebutuhan untuk menyediakan media asesmen diri yang membantu mahasiswa menilai kesiapan terhadap profil lulusan dan memahami pilihan karier yang sesuai dengan dirinya. Adapun hasil analisis kebutuhan yang memperlihatkan kebutuhan mahasiswa terhadap media asesmen diri mahasiswa disajikan pada Tabel 1.3.
+Tabel 1.3 Hasil Analisis Kebutuhan Mahasiswa terhadap Media Asesmen Diri
+Indikator Kebutuhan Media
+	Rata-rata Skor
+	Kebutuhan terhadap penggunaan alat penilaian kesiapan diri terhadap profil lulusan
+	3,49
+	Persepsi terhadap kegunaan Media asesmen diri yang dapat membantu memilih arah profil lulusan
+	3,50
+	Keinginan terhadap hasil asesmen yang  disertai umpan balik atau rekomendasi
+	3,51
+	Keinginan terhadap kemudahan  akses media melalui ponsel atau web
+	3,59
+	Keinginan terhadap  tampilan media yang menarik dan mudah dipahami
+	3,68
+	
+
+Secara keseluruhan, hasil analisis kebutuhan menunjukkan adanya kebutuhan terhadap media asesmen diri yang dapat membantu mahasiswa memahami profil lulusan Teknologi Pendidikan, mengenali minat dan kekuatan diri, serta mempertimbangkan arah pengembangan karier berdasarkan hasil refleksi diri. Indikator dengan skor tertinggi adalah kebutuhan akan tampilan yang menarik dan mudah dipahami, disusul akses melalui ponsel atau web serta hasil asesmen yang dilengkapi umpan balik. Ketiga indikator ini dapat menjadi prioritas dalam menentukan spesifikasi desain media. Temuan mengenai kesiapan karier dan tingginya kebutuhan terhadap media menjadi dasar dalam menentukan karakteristik produk yang akan dikembangkan.
+
+
+3. Signifikansi Pengembangan
+Pengembangan website asesmen diri dan rekomendasi karier ini penting dilakukan karena beberapa alasan:
+1. Kebutuhan di lapangan
+Mahasiswa Teknologi Pendidikan menghadapi pilihan karier yang luas, sementara kemampuan mereka dalam mengambil keputusan karier masih berada pada kategori sedang sebagaimana ditunjukkan pada penelitian terdahulu. Media asesmen diri membantu mahasiswa memetakan pemahaman, kompetensi, dan kesiapan terhadap kelima profil lulusan secara mandiri dan terukur.
+2. Tuntutan perkembangan teknologi
+Mahasiswa terbiasa mengakses informasi melalui perangkat digital. Media berbasis web dapat diakses kapan saja dan di mana saja sehingga memudahkan mahasiswa dari berbagai tingkat semester untuk melakukan asesmen secara berkala dan memantau perkembangan dirinya.
+3. Kelembagaan
+Hasil asesmen dapat menjadi masukan bagi program studi dalam memahami sebaran kesiapan mahasiswa terhadap profil lulusan, sehingga dapat mendukung perencanaan pembelajaran, bimbingan akademik, dan pengembangan kompetensi mahasiswa.
+
+
+4. Tujuan Pengembangan Produk
+Tujuan umum pengembangan ini adalah menghasilkan website asesmen diri dan rekomendasi karier yang layak digunakan mahasiswa Teknologi Pendidikan untuk memetakan arah profil lulusannya. Secara khusus, tujuan pengembangan adalah sebagai berikut.
+1. Mendeskripsikan kondisi faktual dan kebutuhan mahasiswa terhadap media asesmen diri profil lulusan.
+2. Menghasilkan rancangan dan produk media asesmen diri kesiapan profil lulusan Teknologi Pendidikan.
+3. Mengetahui tingkat kelayakan media berdasarkan validasi ahli.
+4. Mengetahui respons pengguna dan kebermanfaatan media dalam membantu mahasiswa memetakan arah profil lulusannya. 
+
+
+________________
+
+
+BAB II 
+RENCANA TAHAPAN PENGEMBANGAN PRODUK
+1. Deskripsi Produk
+Produk yang akan dikembangkan adalah sebuah website asesmen diri dan rekomendasi karier berdasarkan profil lulusan Program Studi Teknologi Pendidikan yang diberi nama EDTI (EdTech Talent Indicator). Nama EDTI merepresentasikan fungsi utama website sebagai sarana untuk mengidentifikasi dan memetakan potensi serta kompetensi mahasiswa dalam ekosistem Educational Technology. Istilah Talent Indicator menekankan hasil asesmen menjadi indikator awal untuk membantu mahasiswa memahami kecenderungan profil karier dan menentukan arah pengembangan diri.
+EDTI merupakan platform asesmen diri berbasis web yang dirancang untuk membantu mahasiswa mengenali potensi, minat, kompetensi, dan kesiapan karier sesuai dengan karakteristik lima profil lulusan Teknologi Pendidikan. Produk berfungsi sebagai alat evaluasi diri yang mengajak mahasiswa menilai pemahaman, minat, kompetensi, dan kesiapannya terhadap kelima profil lulusan, kemudian menyajikan hasil berupa gambaran posisi kompetensi dan rekomendasi arah karier. Kelima profil lulusan yang menjadi acuan adalah (P1) Praktisi Teknologi Pendidikan, (P2) Calon Pengajar, (P3) Asisten Peneliti/Analis Teknologi Pendidikan, (P4) Edutechnopreneurship, dan (P5) Pengembang Kurikulum.
+Pengguna utama adalah mahasiswa Teknologi Pendidikan dari berbagai tingkat semester, sedangkan pengguna pendukung adalah dosen atau pembimbing akademik dan pengelola program studi. Alur penggunaan produk secara garis besar adalah mahasiswa mengisi identitas singkat, mengerjakan asesmen diri pada tiap profil lulusan, memperoleh skor dan visualisasi profil kompetensi, menerima rekomendasi karier serta saran pengembangan kompetensi, dan dapat menelusuri kembali riwayat hasil asesmennya.
+
+
+2. Spesifikasi Teknis
+Fitur utama dan teknologi yang direncanakan disajikan pada Tabel 2.1 Spesifikasi bersifat rancangan awal dan dapat disesuaikan berdasarkan hasil analisis kebutuhan.
+Tabel 2.1 Spesifikasi Teknis Produk
+Komponen
+	Spesifikasi
+	Fitur pengguna
+	Halaman beranda dan panduan penggunaan; profil singkat kelima profil lulusan; asesmen diri per profil (pemahaman, minat, kompetensi, dan kesiapan); skor otomatis; visualisasi hasil berupa grafik radar atau batang; rekomendasi karier dan saran pengembangan kompetensi; riwayat hasil asesmen
+	Fitur pengelola
+	Pengelolaan butir asesmen dan bank rekomendasi; rekapitulasi hasil asesmen secara agregat dan anonim; ekspor data untuk keperluan analisis
+	Mesin rekomendasi
+	Berbasis aturan (rule-based). Skor tiap profil dihitung sebagai jumlah skor butir dibagi skor maksimum dikali 100%, lalu dikategorikan. Profil dengan skor dan minat tertinggi ditampilkan sebagai rekomendasi utama disertai profil alternatif
+	Teknologi
+	Antarmuka dengan HTML5, CSS3, dan JavaScript yang responsif; back-end dan basis data relasional; desain antarmuka dengan perangkat desain seperti Figma atau Canva; peluncuran melalui layanan hosting dan domain
+	Standar kualitas
+	Mengacu pada karakteristik kualitas ISO/IEC 25010 (kesesuaian fungsi, kegunaan, efisiensi kinerja, kompatibilitas, keamanan); aksesibilitas mengacu pada WCAG 2.1; heuristik kegunaan Nielsen (1994)
+	Perlindungan data
+	Data pengguna dikumpulkan seperlunya, diberi persetujuan (informed consent), dan dikelola sesuai prinsip pelindungan data pribadi (UU No. 27 Tahun 2022)
+	Kompatibilitas
+	Dapat diakses melalui peramban modern pada komputer dan ponsel pintar, menjawab butir kebutuhan akses lewat ponsel atau web pada instrumen pre-test
+	Keunggulan produk adalah: (1) berfokus pada profil lulusan program studi sehingga relevan dengan konteks pengguna; (2) memadukan asesmen diri dengan rekomendasi yang dapat ditindaklanjuti; (3) memberikan umpan balik instan dengan visualisasi yang mudah dipahami; dan (4) dapat diakses secara fleksibel tanpa instalasi aplikasi.
+
+
+3. Langkah-Langkah Pengembangan Produk
+Pengembangan produk menggunakan model 4D (Four-D) yang dikemukakan oleh Thiagarajan, Semmel, dan Semmel (1974), yang terdiri atas tahap Define, Design, Develop, dan Disseminate. Model ini dipilih karena tahapannya sistematis, menempatkan analisis kebutuhan pengguna di awal, dan melibatkan penilaian ahli serta uji coba sebelum produk disebarluaskan. Jenis penelitian adalah penelitian dan pengembangan (Research and Development) (Sugiyono, 2019). 
+1.  Tahap Define (Pendefinisian)
+Tahap ini menetapkan apa yang perlu dikembangkan dan mengapa. Peneliti mulai dari studi pendahuluan dan studi literatur untuk memahami permasalahan pengambilan keputusan karier mahasiswa Teknologi Pendidikan (analisis awal-akhir). Kajian ini dilanjutkan dengan analisis pengguna, yaitu mahasiswa lintas semester sebagai pengguna utama serta dosen dan pengelola program studi sebagai pengguna pendukung. Peneliti juga melakukan analisis tugas dan konsep terhadap kelima profil lulusan, yakni Praktisi Teknologi Pendidikan, Calon Pengajar, Asisten Peneliti/Analis Teknologi Pendidikan, Edutechnopreneurship, dan Pengembang Kurikulum. Tujuannya adalah memetakan kompetensi dan indikator awal yang akan diukur.
+Untuk memperoleh data faktual, peneliti menyempurnakan instrumen lalu menyebarkannya kepada mahasiswa. Hasilnya menjadi dasar perumusan tujuan produk. Pada tahap ini diperoleh 201 respons valid dengan temuan utama berupa kesenjangan antara pemahaman bidang studi (3,62) dan kejelasan arah karier (2,78). Kebutuhan terbesar mahasiswa adalah tampilan yang menarik dan mudah dipahami (3,68), akses melalui ponsel atau web (3,59), serta hasil yang disertai umpan balik (3,51). Luaran tahap ini adalah hasil analisis kebutuhan, tujuan produk, serta pemetaan kompetensi profil.
+
+
+2.  Tahap Design (Perancangan)
+Tahap ini menerjemahkan hasil analisis menjadi rancangan konkret produk. Peneliti terlebih dahulu menyusun kisi-kisi dan butir asesmen diri untuk setiap profil lulusan, mencakup aspek pemahaman, minat, kompetensi, dan kesiapan. Berdasarkan butir tersebut, dirancang algoritma penskoran dan rekomendasi berbasis aturan (rule-based). Skor tiap profil dihitung dari jumlah skor butir dibagi skor maksimum dikali 100%, lalu dikategorikan. Profil dengan skor dan minat tertinggi menjadi rekomendasi utama, disertai profil alternatif.
+Selanjutnya, peneliti memilih platform dan teknologi serta menyusun flowchart, wireframe, dan storyboard menggunakan Canva atau Figma. Format tampilan dirancang agar menarik dan mudah dipahami, sesuai prioritas kebutuhan pada tahap Define, dan heuristik kegunaan Nielsen. Pada tahap ini peneliti juga menyiapkan instrumen penelitian, yaitu lembar validasi ahli dan angket respons pengguna. Luaran tahap ini adalah rancangan awal media, instrumen asesmen, dan instrumen penelitian. 
+1. Kisi-kisi Instrumen Asesmen
+Instrumen asesmen adalah perangkat ukur yang menjadi isi inti website, yakni kisi-kisi dan butir pernyataan yang digunakan mahasiswa untuk menilai dirinya terhadap kelima profil lulusan. Kisi-kisi disusun berdasarkan hasil analisis konsep dan tugas dengan mengukur empat aspek pada tiap profil, yaitu pemahaman, minat, kompetensi, dan kesiapan. Setiap butir dilengkapi skala penilaian serta aturan penskoran yang menjadi dasar mesin rekomendasi. Skor tiap profil dihitung secara otomatis, dikategorikan, lalu diterjemahkan menjadi rekomendasi utama dan profil alternatif.
+Tabel 2.2 Kisi-kisi Instrumen Asesmen[a]
+
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+2. Validasi Ahli Materi
+Aspek yang dinilai mencakup kesesuaian isi dengan kelima profil lulusan dan kompetensi Teknologi Pendidikan, kejelasan dan kesesuaian kisi-kisi serta butir asesmen, ketepatan skala dan aturan penskoran, serta kesesuaian rekomendasi karier dan saran pengembangan kompetensi dengan hasil asesmen. Dengan demikian, penilaian terhadap kualitas butir asesmen, skala, dan aturan penskoran, yang pada rancangan sebelumnya dilakukan oleh ahli instrumen/evaluasi, dinilai dalam lembar pada Tabel 2.4.
+Tabel 2.3 Lembar Validasi Ahli Materi[b]
+
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+3. Validasi Ahli Media
+Aspek yang dinilai mencakup tampilan (tata letak, warna, tipografi, dan visualisasi hasil), kegunaan (kemudahan navigasi, kejelasan petunjuk, dan keterbacaan hasil), serta kualitas teknis (fungsi fitur, responsivitas pada ponsel dan web, serta kompatibilitas peramban).
+Tabel 2.4 Lembar Validasi Ahli Media[c]
+
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+4. Validasi Ahli Instrumen Asesmen
+Aspek yang dinilai mencakup kesesuaian butir asesmen dengan indikator pada kisi-kisi, kejelasan dan ketepatan bahasa butir, kesesuaian skala penilaian, ketepatan aturan penskoran dan kategorisasi, serta logika algoritma rekomendasi berbasis aturan. Ahli ini juga menilai angket respons pengguna, yang meliputi kecukupan indikator, kejelasan pernyataan, dan kesesuaian skala.
+Tabel 2.5 Lembar Validasi Ahli Instrumen Asesmen[d]
+
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+5. Respon Pengguna
+Angket mencakup kemudahan penggunaan, kebermanfaatan, tampilan, dan kejelasan hasil rekomendasi (Davis, 1989), serta dapat dilengkapi System Usability Scale (Brooke, 1996) untuk menilai kegunaan secara keseluruhan. Data dari angket ini menjadi dasar untuk menjawab rumusan masalah tentang respons dan kebermanfaatan media.
+Tabel 2.6 Angket Respon Pengguna[e]
+
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+3.  Tahap Develop (Pengembangan)
+Tahap ini mewujudkan rancangan menjadi produk yang teruji dan layak. Peneliti membuat prototipe website sesuai wireframe dan algoritma yang telah dirancang. Prototipe kemudian divalidasi oleh tiga ahli. Ahli materi menilai kesesuaian isi dengan profil lulusan, ahli media menilai tampilan, kegunaan, dan kualitas teknis, dan ahli instrumen/evaluasi menilai butir asesmen, skala, serta aturan penskoran. Penilaian menggunakan lembar validasi berskala Likert dan dianalisis dengan koefisien validitas isi Aiken.
+Prototipe hasil revisi diujicobakan secara terbatas pada kelompok kecil mahasiswa, lalu diperbaiki kembali berdasarkan masukan mereka. Setelah itu, dilakukan uji coba lebih luas untuk memperoleh respons pengguna terkait kemudahan penggunaan, kebermanfaatan, tampilan, dan kejelasan hasil rekomendasi (Davis, 1989), dilengkapi System Usability Scale dengan skor acuan sekitar 68. Pengujian teknis juga dilakukan pada fungsi penskoran, penyimpanan hasil, pemberian rekomendasi, dan kompatibilitas di berbagai peramban dan perangkat. Produk dinyatakan layak apabila mencapai minimal 61%. Luaran tahap ini adalah produk yang telah divalidasi dan direvisi, serta data kelayakan dan respons pengguna. Rancangan awal website asesmen disajikan pada Tabel 2.8. 
+Tabel 2.7 Storyboard
+Frame
+	Visual
+	Keterangan
+	1
+	  
+
+	Simple style website in blue and yellow or orange color
+
+
+Menu Website
+* menampilkan bagian profil Teknologi Pendidikan
+* pengguna memilih satu dari lima pilihan profile
+	2
+	  
+
+	Konten: pernyataan asesmen
+
+
+Navigasi: 
+* tombol pilihan jawaban
+* indikator progres
+* tombol kembali
+* perpindahan halaman
+	3
+	  
+
+	Graphic: simple and easy to understand
+
+
+* menampilkan visualisasi hasil asesmen dalam bentuk diagram radar
+* memperlihatkan perbandingan kecenderungan pengguna pada lima bidang profil
+	4
+	  
+
+	Interaksi: menyelesaikan asesmen dengan hasil akhir profil serta rekomendasi karier.
+	5
+	  
+
+	Laman akhir disajikan dalam kode profesi.
+
+
+Rekomendasi disajikan dalam bentuk profesi yang dapat menjadi referensi pengembangan karier
+	
+
+4.  Tahap Disseminate (Penyebarluasan)
+Tahap akhir ini membawa produk kepada pengguna yang lebih luas. Peneliti mengemas produk final beserta panduan penggunaannya, lalu memperkenalkannya kepada mahasiswa dan program studi agar dapat dimanfaatkan secara berkelanjutan, termasuk untuk memantau sebaran kesiapan mahasiswa terhadap profil lulusan. Peneliti juga mengumpulkan respons pengguna sebagai bahan perbaikan lanjutan, memantau data penggunaan seperti jumlah pengguna dan tingkat penyelesaian asesmen, serta menyusun laporan dan publikasi hasil. Luaran tahap ini adalah produk akhir dan panduan penggunaan, serta laporan penelitian.
+Berikut merangkum alur pengembangan dari kebutuhan hingga produk akhir. Ringkasan tahapan disajikan pada Tabel 2.9. 
+Tabel 2.8 Ringkasan Tahap Pengembangan
+Tahap
+	Kegiatan
+	Luaran
+	Define (Pendefinisian)
+	Studi literatur; analisis pengguna, tugas, dan konsep lima profil lulusan; angket kebutuhan dan perumusan tujuan
+	Hasil analisis kebutuhan, daftar profil dan indikator awal, tujuan produk
+	Design (Perancangan)
+	Penyusunan kisi-kisi dan butir asesmen; perancangan algoritma skor dan rekomendasi; pemilihan platform; flowchart, wireframe, storyboard; penyusunan instrumen validasi dan angket respons
+	Rancangan awal media, instrumen asesmen, instrumen penelitian
+	Develop (Pengembangan)
+	Pembuatan prototipe; validasi tiga ahli dan revisi; uji coba terbatas dan revisi; uji coba lebih luas dan analisis respons        
+	Produk tervalidasi dan direvisi, data kelayakan dan respons pengguna
+	Disseminate (Penyebarluasan)
+	Pengemasan produk dan panduan; pengenalan kepada mahasiswa dan program studi; pelaporan dan publikasi
+	Produk akhir dan panduan, laporan penelitian
+	
+
+4. Analisis Sumber Daya
+1. Sumber Daya Manusia
+Tim yang terlibat dalam pengembangan website asesmen diri dan rekomendasi karier berdasarkan profil lulusan mahasiswa Teknologi Pendidikan dijabarkan pada Tabel 2.10. 
+Tabel 2.9 Sumber Daya Manusia
+Peran
+	Jumlah
+	Tugas
+	Tim peneliti dan pengembang (mahasiswa)
+	4
+	Menganalisis kebutuhan; merancang instrumen dan media; mengembangkan prototype; mengumpulkan dan menganalisis data; menyusun laporan
+	Dosen pengampu atau pembimbing
+	1
+	Memberi arahan metodologis dan masukan terhadap rancangan serta laporan
+	Ahli materi
+	1
+	Menilai kesesuaian isi dengan profil lulusan dan kompetensi Teknologi Pendidikan
+	Ahli media
+	1
+	Menilai tampilan, kegunaan, dan kualitas teknis website
+	Ahli instrumen atau evaluasi
+	1
+	Menilai kualitas butir asesmen, skala, dan aturan penskoran
+	Responden mahasiswa
+	N = 201
+	Mengisi angket kebutuhan,  menguji coba produk, dan mengisi angket respon.
+	
+
+2. Sumber Daya Fisik dan Teknologi
+Kebutuhan sarana dan teknologi dalam pengembangan website asesmen diri dan rekomendasi karier berdasarkan profil lulusan mahasiswa Teknologi Pendidikan terbagi menjadi tiga kategori:
+1. Perangkat keras seperti laptop untuk pengembangan, ponsel pintar untuk uji kompatibilitas serta koneksi internet.
+2. Perangkat lunak perancangan yaitu Canva website untuk wireframe dan antarmuka, peramban modern.
+3. Pengumpulan dan analisis data menggunakan Google Forms untuk angket dan lembar validasi serta penggunaan Microsoft Excel untuk analisis deskriptif
+
+
+3. Anggaran
+Penelitian ini tidak mencantumkan rincian anggaran biaya karena pelaksanaannya direncanakan memanfaatkan fasilitas, perangkat, dan sumber daya yang telah tersedia. Proses penelitian, mulai dari analisis kebutuhan, perancangan media, penilaian ahli, hingga pengumpulan persepsi mahasiswa dan dosen, disesuaikan dengan sumber daya yang dimiliki peneliti. Oleh karena itu, penelitian ini tidak menyusun estimasi biaya khusus untuk setiap tahap pelaksanaan. Apabila terdapat kebutuhan biaya operasional selama penelitian, pembiayaannya disesuaikan dengan kebutuhan aktual dan kemampuan peneliti. 
+
+
+5. Jadwal Pelaksanaan (Timeline)
+Kegiatan penelitian direncanakan berlangsung selama empat bulan, sebagaimana disajikan pada Tabel 2.11. Penentuan bulan kalender dilakukan menyesuaikan jadwal perkuliahan.
+Tabel 2.10 Jadwal Pelaksanaan
+Tahap
+	Rincian Kegiatan
+	Waktu Pelaksanaan
+	September
+	Oktober
+	November
+	Desember
+	1
+	2
+	3
+	4
+	1
+	2
+	3
+	4
+	1
+	2
+	3
+	4
+	5
+	1
+	2
+	3
+	4
+	Define
+	Studi pendahuluan dan studi literatur
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Penyempurnaan instrumen pre-test (angket)
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Penyebaran angket dan analisis kebutuhan
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Design
+	Perancangan (kisi-kisi, algoritma, wireframe)
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Develop
+	Pengembangan prototype website
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Validasi ahli dan revisi
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Uji coba terbatas dan revisi
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Uji coba lebih luas dan analisis respons
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Disseminate
+	Diseminasi, pengumpulan respon pengguna dan penyusunan laporan
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+6. Evaluasi dan Pemantauan
+Evaluasi dilakukan secara formatif selama pengembangan dan diakhiri dengan penilaian respons pengguna. Evaluasi mencakup tiga hal berikut.
+1. Validasi ahli. Ahli materi, ahli media, dan ahli instrumen/evaluasi menilai produk menggunakan lembar validasi berskala Likert. Kesepakatan antarpenilai dapat dianalisis dengan koefisien validitas isi Aiken (Aiken, 1985), dengan nilai V ≥ 0,80 yang lazim digunakan sebagai batas butir valid. Seluruh saran ahli dicatat sebagai dasar revisi.
+2. Uji coba dan respon pengguna. Mahasiswa mengisi angket respons yang mencakup kemudahan penggunaan, kebermanfaatan, tampilan, dan kejelasan hasil rekomendasi, mengacu pada konstruk perceived ease of use dan perceived usefulness (Davis, 1989). Kegunaan keseluruhan dapat dilengkapi dengan System Usability Scale (Brooke, 1996) dengan skor rata-rata acuan sekitar 68 (Sauro & Lewis, 2016).
+3. Kinerja teknis. Pengujian fungsi (penskoran, penyimpanan hasil, dan pemberian rekomendasi) serta kompatibilitas pada beberapa peramban dan perangkat, mengacu pada karakteristik kualitas ISO/IEC 25010. Skor hasil validasi dan angket respons dihitung dengan rumus P = (Σx / Σxi) × 100%, dengan Σx adalah jumlah skor jawaban dan Σxi adalah jumlah skor maksimum. Hasil diinterpretasikan menggunakan kriteria pada Tabel 2.5 (Riduwan, 2012). Produk dinyatakan layak apabila memperoleh persentase minimal 61% (kategori layak).
+
+
+Tabel 2.11 Kriteria Interpretasi Persentase Skor
+Persentase
+	Kriteria Kelayakan
+	100% - 81%
+	Sangat layak / sangat baik
+	80% - 61%
+	Layak / baik
+	60% - 41%
+	Cukup layak / cukup
+	40% - 21%
+	Kurang layak / kurang
+	20% - 0%
+	Tidak layak / sangat kurang
+	
+
+Pemantauan proses dilakukan dengan pencatatan kemajuan, serta peninjauan oleh dosen pengampu pada tiap akhir tahapan. Setelah produk diluncurkan, pemantauan dapat dilengkapi dengan jumlah data penggunaan, seperti jumlah pengguna, tingkat penyelesaian asesmen, dan masukan pengguna, sebagai bahan perbaikan lanjutan.
+________________
+BAB III 
+KESIMPULAN
+Pengembangan website asesmen diri dan rekomendasi karier berdasarkan profil lulusan mahasiswa Teknologi Pendidikan dilatarbelakangi oleh adanya kebutuhan mahasiswa untuk memahami potensi diri dan menentukan arah karier yang sesuai dengan profil lulusan program studi. Hasil analisis kebutuhan terhadap 201 mahasiswa menunjukkan bahwa pemahaman mahasiswa mengenai ruang lingkup Teknologi Pendidikan tergolong baik, dengan rata-rata skor 3,62. Namun, gambaran arah karier setelah lulus masih memperoleh rata-rata skor 2,78, sedangkan keyakinan dalam mengambil keputusan karier memperoleh skor 2,84. Temuan ini menunjukkan adanya kesenjangan antara pemahaman mahasiswa terhadap bidang studinya dan kesiapan mereka dalam menentukan arah karier.
+Berdasarkan kebutuhan tersebut, penelitian ini merencanakan pengembangan website asesmen diri yang mengacu pada lima profil lulusan Program Studi Teknologi Pendidikan, yaitu Praktisi Teknologi Pendidikan, Calon Pengajar, Asisten Peneliti/Analis Teknologi Pendidikan, Edutechnopreneurship, dan Pengembang Kurikulum. Website dirancang untuk membantu mahasiswa mengenali minat, pemahaman, kompetensi, dan kesiapan diri melalui asesmen mandiri. Hasil asesmen akan disajikan dalam bentuk skor, visualisasi profil kompetensi, serta rekomendasi arah karier dan saran pengembangan kompetensi yang dapat dijadikan bahan pertimbangan mahasiswa dalam merencanakan kariernya.
+Pengembangan produk direncanakan menggunakan model 4D yang meliputi tahap Define, Design, Develop, dan Disseminate. Kelayakan produk akan dinilai melalui validasi ahli materi, ahli media, dan ahli instrumen atau evaluasi. Selanjutnya, uji coba dan pengumpulan respons mahasiswa dilakukan untuk mengetahui kemudahan penggunaan, kejelasan hasil asesmen, serta kebermanfaatan website bagi pengguna. Hasil evaluasi tersebut menjadi dasar untuk memperbaiki dan menyempurnakan produk sebelum diperkenalkan kepada mahasiswa dan program studi.
+Melalui pengembangan ini, website asesmen diri diharapkan dapat menjadi salah satu alternatif media pendukung pengembangan karier mahasiswa Teknologi Pendidikan. Produk ini juga diharapkan dapat memberikan masukan bagi program studi dalam memahami kebutuhan mahasiswa dan merencanakan dukungan pembelajaran serta bimbingan akademik yang relevan. Dengan demikian, pengembangan website ini diharapkan dapat mendukung mahasiswa dalam mengenali potensi diri, memahami pilihan karier, dan mempersiapkan kompetensi yang sesuai dengan profil lulusan Teknologi Pendidikan.
+
+
+
+
+________________
+
+
+DAFTAR PUSTAKA
+Aiken, L. R. (1985). Three coefficients for analyzing the reliability and validity of ratings. Educational and Psychological Measurement, 45(1), 131-142. https://doi.org/10.1177/0013164485451012.
+Brooke, J. (1996). SUS: A “quick and dirty” usability scale. Dalam P. W. Jordan, B. Thomas, B. A. Weerdmeester, & I. L. McClelland (Eds.), Usability evaluation in industry (hlm. 189-194). Taylor & Francis.
+Davis, F. D. (1989). Perceived usefulness, perceived ease of use, and user acceptance of information technology. MIS Quarterly, 13(3), 319-340. https://doi.org/10.2307/249008.
+International Organization for Standardization & International Electrotechnical Commission. (2011). Systems and software engineering: Systems and software quality requirements and evaluation (SQuaRE): System and software quality models (ISO/IEC 25010:2011).
+Januszewski, A., & Molenda, M. (Eds.). (2008). Educational technology: A definition with commentary. Lawrence Erlbaum Associates.
+Nielsen, J. (1994). Enhancing the explanatory power of usability heuristics. Proceedings of the SIGCHI Conference on Human Factors in Computing Systems, 152-158. https://doi.org/10.1145/191666.191729.
+Peraturan Menteri Pendidikan dan Kebudayaan Republik Indonesia Nomor 3 Tahun 2020 tentang Standar Nasional Pendidikan Tinggi. (2020).
+Peraturan Menteri Pendidikan, Kebudayaan, Riset, dan Teknologi Republik Indonesia Nomor 53 Tahun 2023 tentang Penjaminan Mutu Pendidikan Tinggi. (2023).
+Peraturan Menteri Pendidikan Nasional Republik Indonesia Nomor 16 Tahun 2007 tentang Standar Kualifikasi Akademik dan Kompetensi Guru. (2007).
+Peraturan Presiden Republik Indonesia Nomor 8 Tahun 2012 tentang Kerangka Kualifikasi Nasional Indonesia. (2012).
+Riduwan. (2012). Skala pengukuran variabel-variabel penelitian. Alfabeta.
+Sauro, J., & Lewis, J. R. (2016). Quantifying the user experience: Practical statistics for user research (2nd ed.). Morgan Kaufmann.
+Sugiyono. (2019). Metode penelitian kuantitatif, kualitatif, dan R&D. Alfabeta.
+Thiagarajan, S., Semmel, D. S., & Semmel, M. I. (1974). Instructional development for training teachers of exceptional children: A sourcebook. Indiana University, Center for Innovation in Teaching the Handicapped.
+Undang-Undang Republik Indonesia Nomor 14 Tahun 2005 tentang Guru dan Dosen. (2005).
+Undang-Undang Republik Indonesia Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi. (2022).
+World Wide Web Consortium. (2018). Web content accessibility guidelines (WCAG) 2.1. https://www.w3.org/TR/WCAG21/.
+________________
+Lampiran dokumentasi 
+
+
+Hasil Analisis Kebutuhan
+	 Forms response chart. Question title: Saya memahami bahwa Teknologi Pendidikan mencakup kegiatan menciptakan, menggunakan, dan mengelola proses serta sumber belajar.. Number of responses: 201 responses. 
+
+	 Forms response chart. Question title: Saya memahami materi yang harus saya kuasai sebagai lulusan Teknologi Pendidikan. Number of responses: 201 responses. 
+
+	 Forms response chart. Question title: Saya sudah memiliki gambaran arah karier setelah lulus. Number of responses: 201 responses. 
+
+	 Forms response chart. Question title: Saya yakin dapat mengambil keputusan karier yang tepat bagi diri saya. Number of responses: 201 responses. 
+
+	 Forms response chart. Question title: Saya mengetahui minat dan kekuatan diri yang berkaitan dengan pilihan karier. Number of responses: 201 responses. 
+
+	 Forms response chart. Question title: Luasnya pilihan karier lulusan membuat saya bingung menentukan arah. Number of responses: 201 responses. 
+
+	 Forms response chart. Question title: Saya membutuhkan alat untuk menilai sendiri kesiapan saya terhadap profil lulusan. Number of responses: 201 responses. 
+
+	 Forms response chart. Question title: Media asesmen diri akan membantu saya memilih arah profil lulusan. Number of responses: 201 responses. 
+
+	 Forms response chart. Question title: Saya menginginkan hasil asesmen yang langsung tampil disertai umpan balik/rekomendasi. Number of responses: 201 responses. 
+
+	 Forms response chart. Question title: Saya lebih nyaman jika media dapat diakses lewat ponsel atau web. Number of responses: 201 responses. 
+
+	 Forms response chart. Question title: Saya menginginkan media yang tampilannya menarik dan mudah dipahami. Number of responses: 201 responses. 
+
+	 Forms response chart. Question title: Dari lima profil lulusan Program Studi Teknologi Pendidikan, profil lulusan mana saja yang anda ketahui?. Number of responses: 201 responses. 
+
+	 Forms response chart. Question title: Dari lima profil lulusan Program Studi Teknologi Pendidikan, profil manakah yang paling anda minati atau dituju oleh mahasiswa dan lulusan dalam mencari pekerjaan?. Number of responses: 201 responses. 
+
+	 Forms response chart. Question title: Dibawah ini, alat asesmen diri karier atau kompetensi apa yang pernah anda gunakan?. Number of responses: 201 responses. 
+
+	
+
+
+
+
+
+LEMBAR VALIDASI AHLI MATERI 
+Lembar Validitas Pengembangan Website EDTI (EdTech Talent Indicator): Website Asesmen Diri Dan Rekomendasi Karier Berdasarkan Profil Lulusan Mahasiswa Teknologi Pendidikan
+
+
+Peneliti
+	: 
+	1. Elma Mukhsinah
+	
+
+	
+
+	2. Fayyaza Ariefa Yusvinanda
+	
+
+	
+
+	3. Gracia Emmanuella
+	
+
+	
+
+	4. Khaula Maritza Sulaeman
+	Dosen Pembimbing 
+	: 
+	Ridha Hidayani, M.Pd.
+	
+
+1. PENGANTAR
+Pengembangan website  merupakan suatu proses yang membutuhkan pertimbangan dari berbagai aspek, termasuk kelayakan dari sudut pandang ahli materi. Oleh karena itu, lembar validasi ini bertujuan untuk memperoleh penilaian Bapak/Ibu terhadap materi yang terdapat dalam Website EDTI (EdTech Talent Indicator): Website Asesmen Diri Dan Rekomendasi Karier Berdasarkan Profil Lulusan Mahasiswa Teknologi Pendidikan yang telah dikembangkan. Atas waktu dan kesediaan Bapak/Ibu menjadi validator dan mengisi lembar validasi ini, saya ucapkan terima kasih.
+
+
+2. PETUNJUK PENGISIAN
+1. Bapak/Ibu dimohon untuk memberikan skor pada setiap butir pernyataan dengan memberikan tanda centang (✓) pada kolom dengan skala penilaian sebagai berikut:
+4 = Sangat Baik
+3 = Baik
+2 = Kurang
+1 = Tidak Baik
+2. Bapak/Ibu dimohon untuk memberikan komentar apabila terdapat kritik dan saran perbaikan pada baris yang telah disediakan.
+________________
+C. INSTRUMEN/PENILAIAN
+
+
+
+
+ANGKET RESPON PENGGUNA WEBSITE EDTI (EDTECH TALENT INDICATOR)
+   1. Pengantar dan Persetujuan Responden
+Terima kasih telah mencoba website EDTI (EdTech Talent Indicator). Angket ini bertujuan mengetahui respons Anda terhadap kemudahan penggunaan, kebermanfaatan, tampilan, dan kejelasan hasil rekomendasi website. 
+   * Tidak ada jawaban benar atau salah, jawab sesuai pengalaman Anda sebenarnya
+   * Penilaian Anda akan menjadi bahan perbaikan produk.
+   * Data dikumpulkan seperlunya, hanya digunakan untuk keperluan penelitian, dan dikelola sesuai prinsip perlindungan data pribadi (UU No. 27 Tahun 2022). 
+
+
+   2. Identitas Responden
+No
+	Pertanyaan
+	Isian
+	1
+	Nama/inisial
+	................................
+	2
+	Angkatan / semester
+	................................
+	3
+	Perangkat yang digunakan
+	☐ Ponsel pintar ☐ Laptop/komputer ☐ Tablet
+	   3. Petunjuk Pengisian
+Setelah mencoba website EDTI, berikan tanda centang (✓) pada kolom yang paling sesuai. Untuk menilai kegunaan keseluruhan (Brooke, 1996). Berikan tanda centang pada angka 1 (Sangat Tidak Setuju) sampai 5 (Sangat Setuju).
+Singkatan
+	Arti
+	Skor
+	STS
+	Sangat Tidak Setuju
+	1
+	TS
+	Tidak Setuju
+	2
+	N
+	Neutral
+	3
+	S
+	Setuju
+	4
+	SS
+	Sangat Setuju
+	5
+	
+
+   4. Pernyataan Aspek 1 Kemudahan Penggunaan
+No
+	Pernyataan
+	STS (1)
+	TS (2)
+	N (3)
+	S (4)
+	SS (5)
+	1
+	Saya mudah memahami cara menggunakan website EDTI dari halaman beranda dan panduan penggunaan.
+	☐
+	☐
+	☐
+	☐
+	☐
+	2
+	Menu dan tombol navigasi (pilihan jawaban, kembali, lanjut) mudah ditemukan dan digunakan.
+	☐
+	☐
+	☐
+	☐
+	☐
+	3
+	Indikator progres membantu saya mengetahui bagian asesmen yang sedang dan akan dikerjakan.
+	☐
+	☐
+	☐
+	☐
+	☐
+	4
+	Website dapat diakses dengan lancar melalui ponsel maupun laptop tanpa perlu menginstal aplikasi.
+	☐
+	☐
+	☐
+	☐
+	☐
+	5
+	Saya dapat menyelesaikan seluruh asesmen sampai muncul hasil tanpa bantuan orang lain.
+	☐
+	☐
+	☐
+	☐
+	☐
+	
+
+
+
+   5. Pernyataan Aspek 2 Kebermanfaatan
+No
+	Pernyataan
+	STS (1)
+	TS (2)
+	N (3)
+	S (4)
+	SS (5)
+	6
+	Website EDTI membantu saya memahami lima profil lulusan Teknologi Pendidikan.
+	☐
+	☐
+	☐
+	☐
+	☐
+	7
+	Asesmen membantu saya mengenali minat dan kekuatan diri yang berkaitan dengan karier.
+	☐
+	☐
+	☐
+	☐
+	☐
+	8
+	Asesmen membantu saya menilai tingkat kesiapan dan kompetensi saya terhadap tiap profil lulusan.
+	☐
+	☐
+	☐
+	☐
+	☐
+	9
+	Website membantu saya lebih yakin dalam mempertimbangkan arah karier setelah lulus.
+	☐
+	☐
+	☐
+	☐
+	☐
+	10
+	Saya bersedia menggunakan kembali website ini secara berkala untuk memantau perkembangan diri.
+	☐
+	☐
+	☐
+	☐
+	☐
+	
+
+
+
+   6. Pernyataan Aspek 3 Tampilan
+No
+	Pernyataan
+	STS (1)
+	TS (2)
+	N (3)
+	S (4)
+	SS (5)
+	11
+	Tata letak website rapi, konsisten, dan menarik.
+	☐
+	☐
+	☐
+	☐
+	☐
+	12
+	Kombinasi warna nyaman dilihat dan tidak mengganggu keterbacaan.
+	☐
+	☐
+	☐
+	☐
+	☐
+	13
+	Jenis dan ukuran huruf mudah dibaca, baik pada layar ponsel maupun laptop.
+	☐
+	☐
+	☐
+	☐
+	☐
+	14
+	Petunjuk dan pernyataan asesmen disajikan dengan bahasa yang jelas dan mudah dipahami.
+	☐
+	☐
+	☐
+	☐
+	☐
+	15
+	Grafik visualisasi hasil (radar/batang) mudah dibaca dan dipahami.
+	☐
+	☐
+	☐
+	☐
+	☐
+	________________
+
+
+   7. Pernyataan Aspek 4 Kejelasan Hasil Rekomendasi
+No
+	Pernyataan
+	STS (1)
+	TS (2)
+	N (3)
+	S (4)
+	SS (5)
+	16
+	Skor setiap profil lulusan ditampilkan dengan jelas dan mudah dipahami.
+	☐
+	☐
+	☐
+	☐
+	☐
+	17
+	Rekomendasi profil utama dan profil alternatif sesuai dengan gambaran diri saya.
+	☐
+	☐
+	☐
+	☐
+	☐
+	18
+	Rekomendasi profesi/karier yang diberikan jelas dan dapat dijadikan referensi pengembangan karier.
+	☐
+	☐
+	☐
+	☐
+	☐
+	19
+	Saran pengembangan kompetensi yang diberikan jelas dan dapat saya tindak lanjuti.
+	☐
+	☐
+	☐
+	☐
+	☐
+	20
+	Hasil asesmen muncul segera setelah asesmen selesai dan riwayat hasil dapat dilihat kembali.
+	☐
+	☐
+	☐
+	☐
+	☐
+	________________
+
+
+   8. Pernyataan System Usability Scale (SUS)
+No
+	Pernyataan
+	STS (1)
+	TS (2)
+	N (3)
+	S (4)
+	SS (5)
+	1
+	Saya berpikir akan sering menggunakan website ini.
+	☐
+	☐
+	☐
+	☐
+	☐
+	2
+	Saya merasa website ini terlalu rumit untuk digunakan.
+	☐
+	☐
+	☐
+	☐
+	☐
+	3
+	Saya merasa website ini mudah digunakan.
+	☐
+	☐
+	☐
+	☐
+	☐
+	4
+	Saya membutuhkan bantuan orang teknis untuk dapat menggunakan website ini.
+	☐
+	☐
+	☐
+	☐
+	☐
+	5
+	Saya merasa fitur-fitur pada website ini terintegrasi dengan baik.
+	☐
+	☐
+	☐
+	☐
+	☐
+	6
+	Saya merasa ada terlalu banyak ketidakkonsistenan pada website ini.
+	☐
+	☐
+	☐
+	☐
+	☐
+	7
+	Saya membayangkan sebagian besar orang akan cepat belajar menggunakan website ini.
+	☐
+	☐
+	☐
+	☐
+	☐
+	8
+	Saya merasa website ini sangat membingungkan untuk digunakan.
+	☐
+	☐
+	☐
+	☐
+	☐
+	9
+	Saya merasa sangat percaya diri menggunakan website ini.
+	☐
+	☐
+	☐
+	☐
+	☐
+	10
+	Saya perlu belajar banyak hal terlebih dahulu sebelum dapat menggunakan website ini.
+	☐
+	☐
+	☐
+	☐
+	☐
+	
+
+Aspek pada tiap profil lulusan
+KOMPONEN
+	HAL YANG DIANALIS
+	Ruang lingkup pekerjaan
+	Apa tugas dan tanggung jawab profesi tersebut? 
+	Pengetahuan (Knowledge)
+	Apa yang harus diketahui dan dipahami? 
+	Keterampilan (Skills) 
+	Apa yang harus mampu dilakukan? 
+	Kompetensi pendukung 
+	Sikap, kemampuan interpersonal, dan kemampuan profesional yang diperlukan. 
+	
+
+
+
+Kompetensi yang dimiliki tiap profil lulusan : 
+   1. Praktisi Teknologi Pendidikan
+Acuan utama: PermenPANRB No. 3 Tahun 2021. Peraturan ini mengatur standar kompetensi Jabatan Fungsional Pengembang Teknologi Pembelajaran. Ada enam kompetensi teknis yang dapat kita gunakan sebagai acuan. 
+No.
+	Kompetensi
+	Kemampuan yang perlu dimiliki
+	1.
+	Analisis kebutuhan pembelajaran
+	Mengidentifikasi masalah dan kebutuhan pembelajaran
+	2.
+	Perancangan teknologi pembelajaran
+	Merancang solusi, strategi, dan desain pembelajaran
+	3. 
+	Pengembangan teknologi pembelajaran
+	Mengembangkan media, bahan ajar, dan sumber belajar
+	4.
+	Penerapan model pembelajaran berbasis teknologi 
+	Mengimplementasikan teknologi dalam kegiatan pembelajaran 
+	5.
+	Difusi hasil pengembangan 
+	Menyebarluaskan hasil pengembangan teknologi pembelajaran 
+	6.
+	Pengendalian dan evaluasi 
+	Mengevaluasi efektivitas penerapan teknologi pembelajaran 
+	
+
+Contoh kemampuan konkret:
+   * Menganalisis kebutuhan pengguna.
+   * Membuat storyboard dan desain media pembelajaran.
+   * Mengembangkan media pembelajaran digital.
+   * Mengoperasikan aplikasi authoring atau pengembangan media.
+   * Melakukan evaluasi terhadap produk pembelajaran.
+   2. Calon Pengajar 
+Kita dapat menggunakan empat kompetensi guru sebagai referensi, yaitu pedagogik, kepribadian, sosial, dan profesional.
+No.
+	Kompetensi
+	Kemampuan yang perlu dimiliki
+	1. 
+	Pedagogik
+	Memahami karakteristik peserta didik dan merancang pembelajaran
+	2.
+	Profesional
+	Menguasai materi dan konsep bidang yang diajarkan
+	3.
+	Sosial
+	Berkomunikasi dan berinteraksi secara efektif
+	4. 
+	Kepribadian
+	Menunjukkan tanggung jawab, etika, dan keteladanan profesional
+	Contoh kemampuan konkret:
+   * Menyusun tujuan dan materi pembelajaran.
+   * Memilih metode dan strategi pembelajaran.
+   * Membuat perangkat pembelajaran.
+   * Menggunakan media dan teknologi pembelajaran.
+   * Melaksanakan evaluasi hasil belajar.
+   * Mengelola kelas dan berkomunikasi dengan peserta didik.
+
+
+   3. Asisten Peneliti/Analis Teknologi Pendidikan
+Untuk profil ini, kita bisa mengacu pada ruang lingkup proses penelitian dalam Standar Nasional Pendidikan Tinggi. Proses penelitian mencakup perencanaan, pelaksanaan, penilaian, pengawasan, dan pengendalian. 
+No.
+	Kompetensi
+	Kemampuan yang perlu dimiliki
+	1.
+	Identifikasi masalah
+	Mengidentifikasi dan merumuskan masalah penelitian
+	2.
+	Perencanaan penelitian
+	Menyusun rancangan dan instrumen wawancara
+	3.
+	Pengumpulan data
+	Melakukan observasi, wawancara, angket, dan dokumentasi
+	4.
+	Pengolahan dan analisis data
+	Mengolah serta menginterpretasikan data
+	5.
+	Penyusunan laporan
+	Menyusun laporan dan menyajikan hasil penelitian
+	Contoh kemampuan konkret:
+   * Melakukan kajian literatur.
+   * Menyusun instrumen penelitian.
+   * Menggunakan aplikasi pengolahan data.
+   * Melakukan analisis data kuantitatif maupun kualitatif.
+   * Menyusun laporan penelitian.
+   * Menyajikan hasil penelitian secara sistematis.
+
+
+   4. Edutechnopreneurship
+Pengembangan kompetensi profil lulusan Edutechnopreneurship mengacu pada rumusan profil lulusan APS-TPI dan didukung oleh Peraturan Presiden Nomor 38 Tahun 2026 tentang Pengembangan Kewirausahaan Nasional. Peraturan tersebut memberikan landasan kebijakan mengenai pengembangan usaha kreatif dan inovatif, peningkatan kapasitas manajerial, pemanfaatan teknologi, serta perluasan akses pasar. Substansi tersebut kemudian disesuaikan dengan karakteristik bidang Teknologi Pendidikan untuk merumuskan kompetensi dan indikator kemampuan Edutechnopreneurship.
+No.
+	Kompetensi
+	Kemampuan yang perlu dimiliki
+	1.
+	Identifikasi peluang dan kebutuhan pasar 
+	Mengidentifikasi kebutuhan pengguna dan peluang usaha di bidang teknologi pendidikan. 
+	2.
+	Inovasi dan pengembangan produk teknologi pendidikan 
+	Menghasilkan produk atau layanan teknologi pendidikan yang kreatif, inovatif, dan memiliki nilai guna. 
+	3. 
+	Perencanaan dan pengembangan bisnis 
+	Menyusun model bisnis dan rencana pengembangan usaha teknologi pendidikan. 
+	4. 
+	Pengelolaan dan keberlanjutan usaha 
+	Mengelola sumber daya, operasional, dan keuangan usaha secara berkelanjutan. 
+	5.
+	Pemasaran dan perluasan akses pasar 
+	Menentukan strategi pemasaran dan mempromosikan produk teknologi pendidikan kepada calon pengguna. 
+	Contoh kemampuan konkret:
+   * Mengidentifikasi permasalahan yang dapat dijadikan peluang usaha.
+   * Mengembangkan ide produk edutech.
+   * Membuat prototype produk digital pendidikan.
+   * Menyusun business model canvas.
+   * Melakukan analisis pasar.
+   * Menentukan strategi pemasaran produk.
+
+
+   5. Pengembang Kurikulum
+Acuan utama: PermenPANRB No. 45 Tahun 2021.
+Peraturan tersebut menetapkan lima kompetensi teknis Pengembang Kurikulum. Ini dapat menjadi acuan kuat untuk profil kelima.
+
+
+No.
+	Kompetensi
+	Kemampuan yang perlu dimiliki
+	1.
+	Advokasi kebijakan pendidikan
+	Memahami dan memberikan masukan terkait kebijakan pendidikan
+	2.
+	Perencanaan kurikulum
+	Menganalisis kebutuhan dan merencanakan kurikulum
+	3.
+	Pengembangan kurikulum
+	Merancang dan mengembangkan komponen kurikulum
+	4.
+	Evaluasi kurikulum
+	Mengevaluasi implementasi dan hasil pengembangan kurikulum
+	5.
+	Pengembangan metodologi pembelajaran
+	Mengembangan pendekatan dan metode pembelajaran sesuai kebutuhan.
+	Contoh kemampuan konkret:
+   * Menganalisis kebutuhan kurikulum.
+   * Mengidentifikasi kebutuhan peserta didik dan satuan pendidikan.
+   * Menyusun tujuan dan struktur kurikulum.
+   * Mengembangkan materi dan perangkat kurikulum.
+   * Mengevaluasi implementasi kurikulum.
+   * Mengembangkan metode pembelajaran.
+
+
+
+
+
+
+Profil Lulusan
+	Kompetensi Utama
+	Praktisi Teknologi Pendidikan
+	Analisis kebutuhan, perancangan pembelajaran, pengembangan media dan sumber belajar, penerapan teknologi pembelajaran, evaluasi dan pengendalian
+	Calon Pengajar
+	Pemahaman karakteristik peserta didik, perancangan pembelajaran, pelaksanaan pembelajaran, asesmen pembelajaran, penguasaan materi, komunikasi dan etika profesi
+	Asisten Peneliti / Analis
+	Kajian literatur, identifikasi masalah, perumusan masalah, perancangan penelitian, pengembangan instrumen, pengumpulan data, analisis data, pelaporan hasil
+	Edutechnopreneurship
+	Identifikasi peluang, analisis kebutuhan pasar, inovasi produk, pengembangan produk, perencanaan model bisnis, pengelolaan usaha, pemasaran
+	Pengembang Kurikulum
+	Analisis kebutuhan kurikulum, analisis kebijakan, perencanaan kurikulum, pengembangan komponen kurikulum, pengembangan metodologi pembelajaran, evaluasi kurikulum
+	
+
+
+
+
+
+
+
+[a]turunan dari pemetaan kompetensi kedalam asesmen
+[b]menyesuaikan
+[c]menyesuaikan
+[d]menyesuaikan
+[e]menyesuaikan
